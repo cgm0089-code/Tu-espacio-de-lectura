@@ -1,0 +1,404 @@
+/*Aqui va para el cuerpo de la página */
+body{
+    background-color: #f3e8ff;
+}
+/*Pongo el menú de navegación en fila y centrado*/
+nav ul{
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    gap:25px; /* Este valor controla la separación entre los enlaces*/
+    padding: 0;
+    margin-top: 20px;
+} 
+/*Quito el subrayado de los enlaces y los pongo en negrita y en azul */
+nav ul li a{
+    text-decoration: none;
+    color:#7a3db8;
+    color: #1f3c88;
+    font-weight:bold;
+    font-size:18px;
+}
+/*Esto lo que hace es que cuando pases el ratón por encima del enlace, se ponga morado*/
+nav ul li a:hover{
+    color:#7a3db8;
+}
+/* Estos dos logos va para la imagen*/
+.logo{
+    text-align: center;
+    margin-top: 20px;
+}
+.logo img{
+    width: 150px;
+}
+/* Estos tres h va para darle tamaño y color para las letras */
+ h1{
+    text-align:center;
+    margin-top: 40px;
+    color:#4a1f6f;
+}
+h2{
+    text-align: center;
+    margin-top: 30px;
+    color:#b57be6;
+}
+/* Aqui va a deiseñar la clase contenedor-libro*/
+.contenedor-libros{
+    display: flex;
+    gap:20px;/*Este valor controla la separación entre las imágenes de los libros*/
+    justify-content: center;/*Este valor centra las imágenes*/
+    margin-top: 20px;
+}
+.libro1 img{
+    width: 200px;
+}
+
+.libro2 img{
+    width: 200px;
+}
+.libro3 img{
+    width: 200px;
+}
+.libro4 img{
+    width: 200px;
+}
+/*Para el pie de página*/
+footer {
+    background-color: #4a1f6f; 
+    color: white;                
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* Esto lo que hace es centrar la caja del buscador con fondo claro y esquinas redondeadas*/
+#busqueda{
+    width: 60%;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #f7f4fb;
+    border-radius: 10px;
+}
+
+/* Los campso de texto y desplegables ocupan todo el ancho de la caja*/
+#busqueda input,
+#busqueda select{
+    width: 100%;
+    padding: 10px;
+    padding-right: 1px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+
+}
+/* Aquí es para darle color al boton con el texto en blanco*/
+#busqueda button{
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #7a3db8;
+    color: white;
+    border: white;
+    border-radius: 6px;
+    font-size: 16px;
+}
+/*Al pasar el ratón el botón se pone más oscuro*/
+#busqueda button:hover{
+    background-color: #4a1f6f;
+}
+/* Aqui va para diseñar la tabla*/
+#tabla-resultados{
+ width: 80%;
+ margin: 30px auto;
+ border-collapse: collapse;
+ background-color: white;
+ border-radius: 10px;
+ 
+}
+
+#tabla-resultados th{
+    background-color: #7a3db8;
+    color: white;
+    padding: 12px;
+    text-align: left;
+    font-size: 16px;
+}
+
+#tabla-resultados td{
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+#tabla-resultados tr:hover{
+    background-color: #f3eaff;
+}
+/*Aqui va la caja del forumlario para ponerla centrada con fondo morado claro y sombra*/
+form{
+    background: #f3e8ff;
+    width: 60%;
+    padding: 25px 50px;
+    max-width: 500px;
+    margin: 40px auto;
+    padding-left: 50px;
+    padding-right: 50px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+/* Las etiquetas del formulario las ponemos en negrita y color morado oscuro*/
+form label{
+    display: block;
+    margin-top:10px;
+    font-weight: bold;
+    color:#4a148c;
+}
+/*Aqui todos los campos ocupan el ancho completo con borde morado*/
+input, textarea,select{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 5px;
+    border-radius: 6px;
+    border: 1px solid #b39ddb;
+    font-size: 15px;
+}
+/*Botón morado con texto blanco*/
+button{
+    background-color: #7e57c2;;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    width: 100px;
+    margin-top: 20px;
+
+}
+/* Al pasar el ratón el botón se pone más oscuro*/
+button:hover{
+    background-color: #5e35b1;;
+}
+/* En estos cuatros bloques de tabla, está asignado para la tabla*/
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+th{
+    background-color:#7e57c2;
+    color: white;
+    padding: 10px;
+}
+
+td{
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Pongo los filtros en fila centrados */
+#filtros {
+    width: 60%;
+    margin: 20px auto;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* Las cards se colocan en fila y se reorganizan solas */
+#listadoLibros {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin: 30px auto;
+}
+
+/* Cada card de libro */
+.card-libro {
+    background: white;
+    border-radius: 10px;
+    padding: 15px;
+    width: 180px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/*Aqui vamos a poner el tamaño de la imagen */
+.card-libro img {
+    width: 120px;
+    height: 160px;
+    object-fit: cover;
+}
+
+/* Botones más pequeños */
+.card-libro button {
+    width: 80px;
+    padding: 6px;
+    font-size: 13px;
+    margin: 4px 2px 0;
+}
+
+/* Números de página centrados */
+#paginacion { text-align: center; margin: 20px 0; }
+#paginacion button { width: 40px; padding: 8px; margin: 0 4px; }
+
+/* La página actual se ve más oscura */
+#paginacion button:disabled { background-color: #4a1f6f; cursor: default; }
+
+/* Fondo oscuro que aparece detrás de la ficha */
+#modal {
+    display: none;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.5);
+    justify-content: center;
+    align-items: center;
+}
+
+/* Caja blanca con la información del libro */
+#modalContenido {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    width: 350px;
+    text-align: center;
+}
+
+/* Formulario para añadir un libro nuevo */
+#formularioAnadir {
+    width: 50%;
+    margin: 20px auto;
+    background: white;
+    padding: 20px 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+
+/* Texto negro, centrado y con nueva tipografía dentro de los paneles */
+.estadisticas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); 
+    gap: 15px;
+    padding: 10px;
+    text-align: center; 
+    font-family: 'Segoe UI', Arial, sans-serif; 
+}
+
+.estadisticas-grid div {
+    background: #f3e8ff;         
+    border: 2px solid #4a1f6f;    
+    color: black;                
+    padding: 20px;
+    border-radius: 10px;
+    min-height: 80px;             
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+
+/* Cuadrados simples y bonitos para las estadísticas */
+.estadisticas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 12px;
+    padding: 10px;
+}
+
+.estadisticas-grid div {
+    background: #e9d8ff;         
+    border: 2px solid #6a3fa0;    
+    color: black;                 
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    font-family: Arial, sans-serif; 
+    font-size: 16px;
+    font-weight: 600;
+}
+
+/* Cajitas simples para las consultas XQuery */
+.consulta-panel {
+    background: #f3e8ff;
+    border: 2px solid #7a3db8;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.consulta-panel h3 {
+    margin-top: 0;
+    color: #4a1f6f;
+    text-align: center;
+}
+
+.consulta-panel pre {
+    background: white;
+    padding: 10px;
+    border-radius: 8px;
+    overflow-x: auto;
+    font-size: 14px;
+    border: 1px solid #d3c4ff;
+}
+/* Tarjetas simples para los resultados */
+.resultado-item {
+    background: #e9d8ff;
+    border: 2px solid #6a3fa0;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: black;
+}
+/* Gráficos más limpios */
+.barra-fila {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.barra-etiqueta {
+    width: 120px;
+    font-weight: bold;
+    color: #4a1f6f;
+}
+
+.barra-base {
+    flex: 1;
+    background: #e9d8ff;
+    border-radius: 6px;
+    overflow: hidden;
+    height: 22px;
+}
+
+.barra-indicador {
+    background: #7a3db8;
+    color: white;
+    height: 100%;
+    padding-left: 5px;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+}
+
+/* Mensaje cuando no hay reseñas disponibles */
+.sin-datos {
+    background: #e9d8ff;          
+    border: 2px solid #6a3fa0;   
+    color: black;                
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    width: 80%;
+    margin: 10px auto;
+}
+

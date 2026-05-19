@@ -1,0 +1,132 @@
+<!-- Esto dice que es HTML5 (la versión más nueva) -->
+<!DOCTYPE html>
+<!-- Abrimos el documento en inglés -->
+<html lang="en">
+<!-- La cabeza del documento - aquí va la configuración -->
+<head>
+    <!-- Decimos que usamos caracteres especiales (tildes, etc) -->
+    <meta charset="UTF-8">
+    <!-- Para que se vea bien en móviles -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- El título que aparece en la pestaña del navegador -->
+    <title>Usuario</title>
+    <!-- Traemos los estilos (colores, tamaños, etc) -->
+    <link rel="stylesheet" href="estilos.css">
+<!-- Cerramos la cabeza -->
+</head>
+<!-- Abrimos el cuerpo - aquí va lo que se ve en la página -->
+<body>
+    <!-- El título principal de la página -->
+    <h1> Área de Usuario </h1>
+    
+    <!-- Sección para que los usuarios nuevos se registren -->
+    <section class="seccion" id="registro">
+        <!-- Formulario para registrarse -->
+        <form id="formulario-registro">
+            <!-- Campo para poner el nombre de usuario -->
+            <label for="usuario">Usuario:</label>
+            <input type="text" id="usuario" name="usuario" required>
+
+            <!-- Campo para poner el nombre completo -->
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" required>
+            
+            <!-- Campo para poner el email -->
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            
+            <!-- Campo para poner la contraseña -->
+            <label for="password">Contraseña:</label>
+            <input type="password" id="password" name="password" required>
+            
+            <!-- Campo para confirmar que escribió bien la contraseña -->
+            <label for="confirm_password">Confirmar Contraseña:</label>
+            <input type="password" id="confirm_password" name="confirm_password" required>  
+
+            <!-- Botón para registrarse -->
+            <button type="submit">Registrarse</button>
+        </form>
+    </section>
+
+    <!-- Sección para que los usuarios ya registrados inicien sesión -->
+    <section class="seccion" id="login">
+        <!-- Formulario para iniciar sesión -->
+        <form id="formulario-login">
+            <!-- Campo para poner el email -->
+            <label for="email_login">Email:</label>
+            <input type="email" id="email_login" name="email_login" required>
+
+            <!-- Campo para poner la contraseña -->
+            <label for="password_login">Contraseña:</label>
+            <input type="password" id="password_login" name="password_login" required>
+
+            <!-- Botón para entrar a su cuenta -->
+            <button type="submit">Iniciar Sesión</button>
+        </form>
+    </section>
+
+    <!-- Sección privada que se ve solo si el usuario inició sesión -->
+    <section class="seccion" id="area-privada" style="display:none;">
+        <!-- Encabezado de bienvenida -->
+        <h2> Mi Área Personal</h2>
+        <p> <strong>Bienvenido/a,<span id="nombreUsuario"></span></strong></p>
+        
+        <!-- Sección para cambiar datos personales -->
+        <h3> Modificar datos personales</h3>
+        <form id="formModificar">
+            <!-- Campo para cambiar el email -->
+            <label>Email</label>
+            <input type="email" id="modEmail">
+
+            <!-- Campo para poner una contraseña nueva -->
+            <label>Contraseña nueva</label>
+            <input type="password" id="modPassword">
+
+            <!-- Botón para guardar los cambios -->
+            <button type="submit">Guardar Cambios</button>
+        </form>
+
+        <!-- Tabla para mostrar los libros que el usuario tiene prestados -->
+        <h3> Libros Prestados</h3>
+        <table id="tablaPrestados">
+            <!-- Encabezado de la tabla -->
+            <thead>
+                <tr>
+                    <th> Título </th>
+                    <th> Autor </th>
+                    <th> Fecha de Préstamo </th>
+                    <th> Fecha de Devolución </th>
+                </tr>
+            </thead>
+            <!-- Cuerpo de la tabla (aquí van los libros prestados) -->
+            <tbody id="bodyPrestados"></tbody>
+        </table>
+
+        <!-- Sección para reservar libros -->
+        <h3> Reservar Libros</h3>
+        <!-- Formulario para pedir un libro -->
+        <form id="formReserva">
+            <!-- Campo para poner el título del libro que quiere reservar -->
+            <input type="text" id="tituloReserva" placeholder="Titulo del Libro" required>
+            <!-- Botón para reservar el libro -->
+            <button type="submit"> Reservar</button>
+        </form>
+        <!-- Tabla para mostrar el historial de reservas -->
+        <table id="tablaHistorial">
+            <!-- Encabezado de la tabla -->
+            <thead>
+                <tr>
+                    <th> Título </th>
+                    <th> Estado </th>
+                </tr>
+            </thead>
+            <!-- Cuerpo de la tabla (aquí va el historial) -->
+            <tbody id="bodyHistorial"></tbody>
+        </table>
+    </section>
+    <!-- Traemos el archivo JavaScript que hace funcionar esta página -->
+    <script src="usuario.js"></script>
+<!-- Cerramos el cuerpo -->
+</body>
+<!-- Cerramos todo el documento HTML -->
+</html>

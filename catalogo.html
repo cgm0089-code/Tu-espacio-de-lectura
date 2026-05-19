@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Libros</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    
+        <h1> Catálogo de Libros</h1>
+        <!--Esta sección es para filtrar todo-->
+       <section id="filtros">
+        <select id="filtroCategoria"><option value="">Todas las categorías</option></select>
+        <select id="filtroAutor"><option value="">Todos los autores</option></select>
+        <select id="filtroEditorial"><option value="">Todas las editoriales</option></select>
+        <select id="filtroAnio"><option value="">Todos los años</option></select>
+        <button onclick="aplicarFiltros()">Filtrar</button>
+        <button onclick="limpiarFiltros()">Limpiar</button>
+       </section>
+
+       <!-- Aquí va el boton de añadir-->
+        <button id="btnAnadir" onclick="mostrarFormulario()">+ Añadir libro</button>
+    
+        <!--Aqui vamos a añadir un listado de libros-->
+         <section id="listadoLibros"></section>
+         <!--Y vamos a añadir una sección de páginas-->
+          <div id="paginacion"></div>
+
+          
+        <script src="catalogo.js"></script>
+</body>
+</html>

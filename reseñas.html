@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilos.css">
+    <title>Reseñas</title>
+</head>
+<body>
+    <h1> Reseñas de un Libro </h1>
+     <form id="Reseñas">
+        <label for="Usuario"> Usuario: </label>
+        <input type="text" id="Usuario" required>
+
+        <label for="Puntuación"> Puntuación: </label>
+        <input type="number" id="Puntuación" min="1" max="10" required>
+
+        <label for="Comentario"> Comentario: </label>
+        <textarea id="Comentario" required></textarea>
+
+        <label for=""idLibro"> ID del Libro: </label>
+        <input type="text" id="idLibro" required>
+        <button type="submit">Enviar Reseña</button>
+     </form>

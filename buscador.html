@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilos.css">
+    <title>Buscador </title>
+</head>
+<body>
+    <h1> Buscador Avanzado</h1>
+   <form id="busqueda">
+        <label for="Título">Título:</label>
+        <input type="text" id="Título" name="Título">
+
+        <label for="Autor"> Autor:</label>
+        <input type="text" id="Autor" name="Autor">
+
+        <label for="ISBN"> ISBN:</label>
+        <input type="text" id="ISBN" name="ISBN">
+
+        <label for="Palabras"> Palabras Clave:</label>
+        <input type="text" id="Palabras" name="Palabras">
+
+        <label for="Categoría"> Categoría:</label>
+        <select id="Categoría" name="Categoría">
+             <option value=""> Todas </option>
+            <option value="Fantasía"> Fantasía </option>
+            <option value="Informática"> Informática </option>
+            <option value="Historia"> Historia </option>
+            <option value="Novela"> Novela</option>
+        </select>
+        
+        <button id="buscar" type="submit"> Buscar </button>
+
+        <h2> Resultados </h2>
+        <table id="tabla-resultados">
+             <thead>
+            <tr>
+                <th colspan="Título"> Título </th>
+                <th colspan="Autor"> Autor </th>
+                <th colspan="ISBN"> ISBN </th>
+                <th colspan="Categoría"> Categoría</th>
+            </tr>  
+        </thead>
+        <tbody> </tbody>
+        </table>
+   </form> 
+   <script src="js/buscador.js"></script>
+</body>
+</html>
